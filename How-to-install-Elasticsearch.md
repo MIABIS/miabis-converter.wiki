@@ -1,5 +1,3 @@
-# How to install Elasticsearch
-
 This  guide is based on the official Elasticsearch installation [guide] (https://www.elastic.co/guide/en/elasticsearch/guide/current/_installing_elasticsearch.html).
 ## Requirements
 The only requirement for installing Elasticsearch is a recent version of Java. Preferably, the latest version of the official Java from [www.java.com](http://www.java.com).
@@ -19,7 +17,8 @@ The only requirement for installing Elasticsearch is a recent version of Java. P
 The response should be similar to:  
   
 
-`{
+```
+{
   "ok" : true,
   "status" : 200,
   "name" : "Terminatrix",
@@ -31,4 +30,5 @@ The response should be similar to:
     "lucene_version" : "4.5.1"
   },
   "tagline" : "You Know, for Search"
-}`
+}
+```
