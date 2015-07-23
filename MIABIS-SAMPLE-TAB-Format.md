@@ -1,5 +1,3 @@
-# MIABIS SAMPLE TAB Format #
-
 ## Introduction ##
 
 The MIABIS SAMPLE TAB format describes samples, one sample per row. Columns are separated by tabulations.
