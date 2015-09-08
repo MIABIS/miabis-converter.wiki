@@ -1,6 +1,6 @@
 This  guide is based on the official Elasticsearch installation [guide] (https://www.elastic.co/guide/en/elasticsearch/guide/current/_installing_elasticsearch.html).
 ## Requirements
-The only requirement for installing Elasticsearch is a recent version of Java. Preferably, the latest version of the official Java from [www.java.com](http://www.java.com).
+The only requirement for installing Elasticsearch is a recent version of Java (Elasticsearch requires at least Java 7). Preferably, the latest version of the official Java from [www.java.com](http://www.java.com).
 
 ## Installing Elasticsearch
 
