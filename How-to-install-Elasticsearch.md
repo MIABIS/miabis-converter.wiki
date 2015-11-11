@@ -4,12 +4,11 @@ The only requirement for installing Elasticsearch is a recent version of Java (E
 
 ## Installing Elasticsearch
 
-1. Download the latest version of Elasticsearch from [here](http://www.elasticsearch.org/download/). On linux you can use the following command:  
-`curl -L -O http://download.elasticsearch.org/PATH/TO/VERSION.zip`
+1. Download Elasticsearch 1.7.3 from [here](https://www.elastic.co/downloads/past-releases/elasticsearch-1-7-3).
 2. Unzip the downloaded file  
-`unzip elasticsearch-$VERSION.zip`
+`unzip elasticsearch-1.7.3.zip`
 3. Get into the elasticsearch foler
-`cd  elasticsearch-$VERSION`
+`cd  elasticsearch-1.7.3`
 4. Start Elasticsearch 
 `bin/elasticsearch`
 5. Test elastic search by running
