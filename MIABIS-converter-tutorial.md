@@ -19,7 +19,7 @@ Please make sure that your system has a recent version of Java (1.8). You can fi
 In order to properly follow this tutorial you will need to download the following tools:
 
 * MIABIS converter: A tool that facilitates sample indexing. It reads and process the input files. [(download it here)](https://github.com/MIABIS/miabis-converter/releases/download/1.0.2/miabis-converter-1.0.1-SNAPSHOT.jar)
-* Elasticsearch: A search server that provides a distributed full-text search engine with an HTTP interface. [(download it here)](https://www.elastic.co/downloads/past-releases/elasticsearch-1-7-3)
+* Elasticsearch: A search server that provides a distributed full-text search engine with an HTTP interface. [(download it here)](https://download.elastic.co/elasticsearch/elasticsearch/elasticsearch-1.7.3.zip)
 
 ## Data
 
@@ -61,28 +61,20 @@ node.name: node1
 Keep in mind that depending on your setup you may need/want to tweak other settings. [Here](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-configuration.html) is a list with all the configuration flags available.
 
 ### Run 
-2. Unzip the downloaded file  
-`unzip elasticsearch-1.7.3.zip`
-3. Get into the elasticsearch foler
-`cd  elasticsearch-1.7.3`
-4. Start Elasticsearch 
-`bin/elasticsearch`
-5. Test elastic search by running
-`curl -X GET http://localhost:9200/`.
-The response should be similar to:  
-  
+
+In order to start elasticsearch open a console/terminal, navigate to `elasticsearch-1.7.3/bin` and execute the file `elasticsearch`. If you are using windows the run the file `elasticsearch.bat`. You can test if elasticsearch is running by opening a browser and navigating to [http://localhost:9200/](http://localhost:9200/). The response should look like this:
 
 ```
 {
-  "ok" : true,
   "status" : 200,
-  "name" : "Terminatrix",
+  "name" : "node1",
+  "cluster_name" : "elixir",
   "version" : {
-    "number" : "0.90.7",
-    "build_hash" : "36897d07dadcb70886db7f149e645ed3d44eb5f2",
-    "build_timestamp" : "2013-11-13T12:06:54Z",
+    "number" : "1.7.3",
+    "build_hash" : "05d4530971ef0ea46d0f4fa6ee64dbc8df659682",
+    "build_timestamp" : "2015-10-15T09:14:17Z",
     "build_snapshot" : false,
-    "lucene_version" : "4.5.1"
+    "lucene_version" : "4.10.4"
   },
   "tagline" : "You Know, for Search"
 }
