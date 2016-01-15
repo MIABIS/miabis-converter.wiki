@@ -23,6 +23,8 @@ In order to properly follow this tutorial you will need to download the followin
 
 ## Data
 
+For this tutorial, we have prepared a sample dataset.[(download it here)]()
+
 ### What is this good for?
 
 ### How Should I format my data?
