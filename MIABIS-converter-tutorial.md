@@ -23,6 +23,8 @@ In order to properly follow this tutorial you will need to download the followin
 
 ## Data
 
+
+
 For this tutorial, we have prepared a sample dataset. [(download it here)](https://drive.google.com/file/d/0BzsYcbs8G1bhQmRQcXdNOG9BOWM/view?usp=sharing)
 
 ## Elasticsearch
