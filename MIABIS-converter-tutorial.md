@@ -23,10 +23,42 @@ In order to properly follow this tutorial you will need to download the followin
 
 ## Data
 
-For this tutorial, we have prepared a sample dataset.[(download it here)](https://drive.google.com/file/d/0BzsYcbs8G1bhQmRQcXdNOG9BOWM/view?usp=sharing)
+For this tutorial, we have prepared a sample dataset. [(download it here)](https://drive.google.com/file/d/0BzsYcbs8G1bhQmRQcXdNOG9BOWM/view?usp=sharing)
 
 ## Elasticsearch
 
+Before you can continue, please unzip the downloaded file `elasticsearch-1.7.3.zip`.
+
+### Configuration
+
+Before we start Elasticsearch, we need to tweak the configuration file. In particular we are interested in two configuration flags:
+
+1. `cluster.name`: This is the name you will assign to your [cluster](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/_basic_concepts.html). This configuration flag is important since it is used to discover and auto-join other nodes. It is important that your _Cluster Name_ is unique and reflects the name of your biobank.
+
+1. `node.name`: This is the name you will assign to your [node](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/_basic_concepts.html). This flag sets the node name. It is important to identify nodes in a cluster.
+
+To change the default configuration, open the file `elasticsearch-1.7.3/config/elasticsearch.yml`. Look for the properties `cluster.name` and `node.name` and replace the default values. In this case, we are going to use _elixir_ as our cluster name and _node1_ as our node name:  
+
+```
+################################### Cluster ###################################
+
+# Cluster name identifies your cluster for auto-discovery. If you're running
+# multiple clusters on the same network, make sure you're using unique names.
+#
+cluster.name: elixir
+
+
+#################################### Node #####################################
+
+# Node names are generated dynamically on startup, so you're relieved
+# from configuring them manually. You can tie this node to a specific name:
+#
+node.name: node1
+```
+
+Keep in mind that depending on your setup you may need/want to tweak other settings. [Here](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-configuration.html) is a list with all the configuration flags available.
+
+### Run 
 2. Unzip the downloaded file  
 `unzip elasticsearch-1.7.3.zip`
 3. Get into the elasticsearch foler
@@ -53,5 +85,3 @@ The response should be similar to:
   "tagline" : "You Know, for Search"
 }
 ```
-
-
