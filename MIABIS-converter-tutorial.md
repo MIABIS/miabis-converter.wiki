@@ -1,7 +1,5 @@
 # MIABIS converter tutorial
 
-## Table of contents
-
 ## Learning objectives
 
 By following this tutorial you will learn:
@@ -9,6 +7,7 @@ By following this tutorial you will learn:
 * How to install, configure and run all the required software.
 * How to format your data.
 * How to index samples and access them though HTTP.
+* How to install and test Kibana.
 
 ## Before you begin
 
