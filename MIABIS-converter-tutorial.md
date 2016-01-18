@@ -124,3 +124,8 @@ To test that the samples are indexed, go to [http://localhost:9200/_count?pretty
 ```
 
 The server is telling us that there are 2000 samples indexed. That means that everything worked just fine.
+
+## Kibana
+
+In order to run _kibana_ simply unzip the file _Jetty_Kibana3.zip_. Open a terminal/console, navigate to the unzipped folder and run the command `java -jar start.jar`. After that go to [http://localhost:8080/kibana-3.1.2](http://localhost:8080/kibana-3.1.2) and explore _kibana_.
+
