@@ -20,6 +20,7 @@ In order to properly follow this tutorial you will need to download the followin
 
 * MIABIS converter: A tool that facilitates sample indexing. It reads and process the input files. [(download it here)](https://github.com/MIABIS/miabis-converter/releases/download/1.0.2/miabis-converter-1.0.2-SNAPSHOT.jar)
 * Elasticsearch: A search server that provides a distributed full-text search engine with an HTTP interface. [(download it here)](https://download.elastic.co/elasticsearch/elasticsearch/elasticsearch-1.7.3.zip)
+* Kibana: Kibana is a web application
 
 ## Data
 
@@ -49,6 +50,8 @@ Before we start Elasticsearch, we need to tweak the configuration file. In parti
 
 1. `node.name`: This is the name you will assign to your [node](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/_basic_concepts.html). This flag sets the node name. It is important to identify nodes in a cluster.
 
+1. `http.cors.enabled`: This flag enables [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS). For this tutorial we are goint to set it to true since we will access the data in our index using _kibana_.
+
 To change the default configuration, open the file `elasticsearch-1.7.3/config/elasticsearch.yml`. Look for the properties `cluster.name` and `node.name` and replace the default values. In this case, we are going to use _elixir_ as our cluster name and _node1_ as our node name:  
 
 ```
@@ -66,6 +69,18 @@ cluster.name: elixir
 # from configuring them manually. You can tie this node to a specific name:
 #
 node.name: node1
+
+...
+
+############################## Network And HTTP ###############################
+
+# Elasticsearch, by default, binds itself to the 0.0.0.0 address, and listens
+# on port [9200-9300] for HTTP traffic and on port [9300-9400] for node-to-node
+# communication. (the range means that if the port is busy, it will automatically
+# try the next port).
+
+http.cors.enabled: true
+
 ```
 
 Keep in mind that depending on your setup you may need/want to tweak other settings. [Here](https://www.elastic.co/guide/en/elasticsearch/reference/1.7/setup-configuration.html) is a list with all the configuration flags available.
@@ -109,4 +124,3 @@ To test that the samples are indexed, go to [http://localhost:9200/_count?pretty
 ```
 
 The server is telling us that there are 2000 samples indexed. That means that everything worked just fine.
-
