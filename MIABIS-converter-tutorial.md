@@ -20,7 +20,7 @@ In order to properly follow this tutorial you will need to download the followin
 
 * MIABIS converter: A tool that facilitates sample indexing. It reads and process the input files. [(download it here)](https://github.com/MIABIS/miabis-converter/releases/download/1.0.2/miabis-converter-1.0.2-SNAPSHOT.jar)
 * Elasticsearch: A search server that provides a distributed full-text search engine with an HTTP interface. [(download it here)](https://download.elastic.co/elasticsearch/elasticsearch/elasticsearch-1.7.3.zip)
-* Kibana: Kibana is a web application
+* Kibana: An open source, browser based analytics and search dashboard for Elasticsearch. Since Kibana is a web application, it requires a web server. For simplicity purposes, you can download _kibana_ running on _Jetty_ (a java web server) from [here](https://drive.google.com/file/d/0BzsYcbs8G1bhUF9hV0hueEZpWlU/view?usp=sharing).
 
 ## Data
 
