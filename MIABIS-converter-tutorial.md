@@ -23,8 +23,6 @@ In order to properly follow this tutorial you will need to download the followin
 
 ## Data
 
-
-
 For this tutorial, we have prepared a sample dataset. [(download it here)](https://drive.google.com/file/d/0BzsYcbs8G1bhQmRQcXdNOG9BOWM/view?usp=sharing)
 
 ## Elasticsearch
@@ -79,3 +77,23 @@ In order to start elasticsearch open a console/terminal, navigate to `elasticsea
   "tagline" : "You Know, for Search"
 }
 ```
+
+## Indexing samples
+Once elasticsearch is running, you can move on to index the sample dataset. The sample dataset contains information of 2000 samples in 6 files:
+
+* _biobanks.txt_: contains all the fields required to describe a biobank.
+* _contacts.txt_: contains all the fields required to describe a contact. A contact is a person responsible for a biobank, sample collection or study.
+* _sample_collections.txt_: contains all the fields required to describe a sample collection.
+* _studies.txt_: contains all the fields required to describe a study.
+* _map.properties_: This file ensures that the column titles in each file point to a valid model attribute and entity. For example, a quick look into _map.properties_ the column `Name` in _biobanks.txt_ points to the attribute `biobank.name`:
+```
+biobank.id = ID
+biobank.acronym = Acronym
+biobank.name = Name
+biobank.url = URL
+```
+
+
+
+
+
