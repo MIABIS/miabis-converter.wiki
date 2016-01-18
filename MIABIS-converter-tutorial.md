@@ -95,6 +95,18 @@ Once elasticsearch is running, you can move on to index the sample dataset. Firs
 
 `java -jar miabis-converter-1.0.2-SNAPSHOT.jar -i samples.txt biobanks.txt sample_collections.txt studies.txt contacts.txt -m map.properties -n elixir -z elixir`
    
+To test that the samples are indexed, go to [http://localhost:9200/_count?pretty=1](http://localhost:9200/_count?pretty=1). The page should look this:
 
+```
+{
+  "count" : 2000,
+  "_shards" : {
+    "total" : 5,
+    "successful" : 5,
+    "failed" : 0
+  }
+}
+```
 
+The server is telling us that there are 2000 samples indexed. That means that everything worked just fine.
 
